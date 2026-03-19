@@ -20,7 +20,7 @@ This application lets you upload one or more PDF files and ask natural-language 
 - Uses **sentence-transformers** (`all-MiniLM-L6-v2`) to embed document chunks — **CPU only, no GPU needed**
 - Stores vectors in a **pgvector** PostgreSQL database with IVFFlat indexing
 - Caches answers in **Redis** (1-hour TTL) so identical queries return instantly
-- Generates responses using **Google Gemini 1.5 Flash** (free-tier friendly)
+- Generates responses using **Google Gemini 2.5 Flash** (free-tier friendly)
 - Frontend is a clean **Streamlit** chat UI
 - Every service runs via a single **Docker Compose** command
 
